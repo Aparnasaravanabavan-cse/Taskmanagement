@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Status</title>
+  <link rel="stylesheet" href="track.css">
+  <!-- Include Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+</head>
+<body>
+  <div class="container">
+    <h1>Track Task Status</h1>
+
+    <!-- Task List with Status -->
+    <table>
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>Task</th>
+          <th>Priority</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="statusTable"></tbody>
+    </table>
+
+    <!-- Back Link with Icon -->
+    <div style="text-align: center; margin-top: 20px;">
+      <a href="dashboard.html" >
+        <i class="fas fa-arrow-left"></i> Back
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+
+    function loadStatusTable() {
+      const statusTable = document.getElementById("statusTable");
+      statusTable.innerHTML = ""; // Clear the table
+
+      tasks.forEach((task, index) => {
+        const row = document.createElement("tr");
+        let color, status;
+
+        // Determine status and color based on priority
+        if (task.priority === "Low") {
+          color = "red";
+          status = "On Hold";
+        } else if (task.priority === "Medium") {
+          color = "yellow";
+          status = "In Progress";
+        } else if (task.priority === "High") {
+          color = "green";
+          status = "Completed";
+        }
+
+        row.innerHTML = `
+          <td>${index + 1}</td>
+          <td>${task.name}</td>
+          <td>${task.priority}</td>
+          <td style="color: ${color}; font-weight: bold;">${status}</td>
+        `;
+        statusTable.appendChild(row);
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", loadStatusTable);
+  </script>
+</body>
+</html>

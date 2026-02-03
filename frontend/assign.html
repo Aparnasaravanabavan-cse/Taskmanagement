@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assign Task</title>
+    <link rel="stylesheet" href="assign.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+</head>
+<body>
+    <!-- Back Icon -->
+    <a href="dashboard.html" class="back-btn ms-3 mt-3 d-inline-block">
+        ⬅️ Back
+    </a>
+
+    <div class="container mt-4">
+        <h2>Assign Task</h2>
+        <form id="assignTaskForm">
+            <input type="hidden" id="editIndex"> <!-- Hidden field for tracking edits -->
+
+            <div class="mb-3">
+                <label class="form-label">Task Assign To</label>
+                <select class="form-select" id="taskAssignTo" required>
+                    <option value="">Select</option>
+                    <option value="Employee1">Employee 1</option>
+                    <option value="Employee2">Employee 2</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Company Name</label>
+                <select class="form-select" id="companyName" required>
+                    <option value="">Select</option>
+                    <option value="CompanyA">Company A</option>
+                    <option value="CompanyB">Company B</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Task Name</label>
+                <input type="text" class="form-control" id="taskName" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Allocation Date</label>
+                <input type="date" class="form-control" id="allocationDate" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Deadline</label>
+                <input type="date" class="form-control" id="deadlineDate" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+
+        <!-- Task List -->
+        <h3 class="mt-4">Assigned Tasks</h3>
+        <table class="table table-bordered mt-3">
+            <thead>
+                <tr>
+                    <th>Assigned To</th>
+                    <th>Company</th>
+                    <th>Task</th>
+                    <th>Allocation Date</th>
+                    <th>Deadline</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="taskList">
+                <!-- Tasks will be added here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="assign.js"></script>
+</body>
+</html>
+
+    

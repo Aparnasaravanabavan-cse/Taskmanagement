@@ -1,0 +1,12 @@
+.modal-content {
+    border-radius: 10px;
+}
+
+.modal-header {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #ddd;
+}
+
+.modal-footer {
+    border-top: 2px solid #ddd;
+}

@@ -1,0 +1,132 @@
+/* General Body and Layout */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4; /* Light background */
+    display: flex;
+    height: 100vh;
+  }
+  
+  /* Sidebar Styles */
+  .sidebar {
+    width: 100px;
+    background-color: rgba(0, 0, 0, 0.8); /* Dark sidebar */
+    color: white;
+    position: fixed;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+  }
+  
+  .sidebar .menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 90%;
+  }
+  
+  .sidebar .menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9em;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    background-color: rgba(50, 50, 50, 0.7); /* Light black */
+    transition: background-color 0.3s ease;
+  }
+  
+  .sidebar .menu a:hover {
+    background-color: #1abc9c; /* Highlight on hover */
+  }
+  
+  /* Container Styles */
+  .container {
+    margin-left: 220px; /* Offset for sidebar */
+    padding: 20px;
+    width: calc(100% - 220px); /* Full width minus sidebar */
+  }
+  
+  .container h1 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  /* Task List Section */
+  .task-list-section {
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }/* Add Task Section Styles */
+  .add-task-section {
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .add-task-section input, .add-task-section select {
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  .add-task-section button {
+    padding: 10px 20px;
+    background: #1abc9c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  
+  .task-list-section h2 {
+    margin-bottom: 10px;
+    color: #444;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  th {
+    background: #f9f9f9;
+  }
+  
+  button {
+    padding: 10px 20px;
+    background: #1abc9c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  button:hover {
+    background: #16a085;
+  }
+  
+  /* Back Button */
+  .back-button {
+    margin-top: 20px;
+    display: inline-block;
+  }
+  

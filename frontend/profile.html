@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile</title>
+  <link rel="stylesheet" href="profile.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+  
+</head>
+<body>
+  <div class="container">
+    <!-- Profile Picture Section -->
+    <div class="profile-picture-container">
+      <label for="profile-pic" style="font-weight: bold;">Profile Picture</label><br>
+      <img id="uploaded-pic" src="OIP.jpg" alt="Profile Picture" class="profile-picture">
+      <input type="file" id="profile-pic" accept="image/*" style="margin-top: 10px;">
+    </div>
+
+    <!-- Profile Information Form -->
+    <h2>Profile Information</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" required><br>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" required><br>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" placeholder="Enter your phone number" required><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" required><br>
+
+      <label for="description">Brief Description:</label>
+      <textarea id="description" placeholder="Tell us about yourself"></textarea><br>
+      
+      <button type="submit">Save</button>
+    </form>
+    
+    <!-- Back Icon -->
+    <div style="text-align: center; margin-top: 20px;">
+      <a href="dashboard.html" >
+        <i class="fas fa-arrow-left"></i>Back
+      </a>
+    </div>
+  </div>
+</body>
+</html>
